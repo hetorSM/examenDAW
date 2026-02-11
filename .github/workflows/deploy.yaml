@@ -15,4 +15,4 @@ jobs:
           script: |
             set -e
             cd /var/www/examenDAW
-            git pull
+            sudo git pull
